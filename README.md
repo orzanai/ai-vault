@@ -24,6 +24,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 15 | Claude fixes your slow Wi-Fi | [WIFI: the channel scan + router prompt](15-wifi.md) |
 | 16 | Claude watches your saved reels | [SAVED: the saved-reels prompt](16-saved.md) |
 | 17 | Claude checks 30 career pages for you | [JOBS: the job-search prompt](17-jobs.md) |
+| 18 | No After Effects: Claude Code animates your reels | [ANIMATE: my exact setup + 4 prompts](18-animate.md) |
 
 ---
 
