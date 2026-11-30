@@ -260,5 +260,22 @@
       "no linkedin"
     ],
     "file": "17-jobs.md"
+  },
+  {
+    "id": "animate",
+    "n": "18",
+    "keyword": "ANIMATE",
+    "title": "My exact Claude Code setup for animated reels (no After Effects)",
+    "hook": "No After Effects, no editor. Claude Code animated everything you're watching.",
+    "summary": "The 5-minute Remotion + Claude Code setup, my 4 prompts (style file, one sentence to a shot, the frame-check loop that fixes overlapping text, beat sync) and how to render. No editor, no GPU.",
+    "type": "Guide",
+    "tags": [
+      "claude code",
+      "remotion",
+      "animation",
+      "reels",
+      "video editing"
+    ],
+    "file": "18-animate.md"
   }
 ]
