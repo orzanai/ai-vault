@@ -277,5 +277,22 @@
       "video editing"
     ],
     "file": "18-animate.md"
+  },
+  {
+    "id": "limit",
+    "n": "19",
+    "keyword": "LIMIT",
+    "title": "Make your $20 Claude plan last",
+    "hook": "Your $20 Claude plan keeps hitting the limit? Try this.",
+    "summary": "Sonnet does the work, Opus advises: the two commands, /usage, the habits that save the most, and my real test (about 40% less than Opus alone).",
+    "type": "Guide",
+    "tags": [
+      "claude code",
+      "usage limits",
+      "advisor",
+      "sonnet",
+      "opus"
+    ],
+    "file": "19-limit.md"
   }
 ]
