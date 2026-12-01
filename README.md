@@ -25,6 +25,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 16 | Claude watches your saved reels | [SAVED: the saved-reels prompt](16-saved.md) |
 | 17 | Claude checks 30 career pages for you | [JOBS: the job-search prompt](17-jobs.md) |
 | 18 | No After Effects: Claude Code animates your reels | [ANIMATE: my exact setup + 4 prompts](18-animate.md) |
+| 19 | Your $20 Claude plan keeps hitting the limit | [LIMIT: Sonnet works, Opus advises + my real test](19-limit.md) |
 
 ---
 
