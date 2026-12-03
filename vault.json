@@ -294,5 +294,22 @@
       "opus"
     ],
     "file": "19-limit.md"
+  },
+  {
+    "id": "panel",
+    "n": "21",
+    "keyword": "PANEL",
+    "title": "Turn your old Android into a second screen",
+    "hook": "Before you sell your old Android for $20, plug it into your computer.",
+    "summary": "PhoneBox setup in 3 steps (or let Claude Code install it), USB or Wi-Fi pairing, and the 3 pages I'd set up first: AI quotas, Claude Code sessions with Allow/Deny, and PC stats.",
+    "type": "Guide",
+    "tags": [
+      "android",
+      "phonebox",
+      "claude code",
+      "second screen",
+      "desk setup"
+    ],
+    "file": "21-panel.md"
   }
 ]
