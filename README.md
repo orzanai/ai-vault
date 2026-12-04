@@ -27,6 +27,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 18 | No After Effects: Claude Code animates your reels | [ANIMATE: my exact setup + 4 prompts](18-animate.md) |
 | 19 | Your $20 Claude plan keeps hitting the limit | [LIMIT: Sonnet works, Opus advises + my real test](19-limit.md) |
 | 21 | Don't sell your old Android, plug it in | [PANEL: turn it into a second screen (PhoneBox setup)](21-panel.md) |
+| 22 | I never download a local model without this | [LOCAL: llmfit setup + what fits on 16/32/64 GB](22-local.md) |
 
 ---
 

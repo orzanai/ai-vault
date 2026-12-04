@@ -311,5 +311,22 @@
       "desk setup"
     ],
     "file": "21-panel.md"
+  },
+  {
+    "id": "local",
+    "n": "22",
+    "keyword": "LOCAL",
+    "title": "Check what a local model needs before you download it",
+    "hook": "4 years as an AI engineer, and I never download a local model without this.",
+    "summary": "llmfit setup (brew, winget or uv), the 4 commands I use, a Claude Code prompt that picks your local model from llmfit's JSON, and what fits on 16, 32 and 64 GB, with the commands to check each one yourself.",
+    "type": "Guide",
+    "tags": [
+      "local llm",
+      "llmfit",
+      "ollama",
+      "claude code",
+      "gpu"
+    ],
+    "file": "22-local.md"
   }
 ]
