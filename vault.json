@@ -328,5 +328,21 @@
       "gpu"
     ],
     "file": "22-local.md"
+  },
+  {
+    "id": "handoff",
+    "n": "23",
+    "keyword": "HANDOFF",
+    "title": "End a long Claude Code session without losing what failed",
+    "hook": "Stop using /compact. Your Claude session needs a handoff file.",
+    "summary": "A ready-made /handoff skill that writes HANDOFF.md (goal, status, files, changes, failed fixes marked DO NOT REPEAT, next step), plus the restart prompt to paste after /clear.",
+    "type": "Skill",
+    "tags": [
+      "claude code",
+      "context",
+      "skills",
+      "workflow"
+    ],
+    "file": "23-handoff.md"
   }
 ]
