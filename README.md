@@ -28,7 +28,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 19 | Your $20 Claude plan keeps hitting the limit | [LIMIT: Sonnet works, Opus advises + my real test](19-limit.md) |
 | 21 | Don't sell your old Android, plug it in | [PANEL: turn it into a second screen (PhoneBox setup)](21-panel.md) |
 | 22 | I never download a local model without this | [LOCAL: llmfit setup + what fits on 16/32/64 GB](22-local.md) |
-| 23 | Stop using /compact, write a handoff file | [HANDOFF: the /handoff skill + restart prompt](23-handoff.md) |
+| 23 | Stop paying your AI to make the same mistake twice | [HANDOFF: the handoff prompt + setup for Claude, ChatGPT, Codex](23-handoff.md) |
 
 ---
 
