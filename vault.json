@@ -348,6 +348,24 @@
     "file": "23-handoff.md"
   },
   {
+    "id": "ssd",
+    "n": "24",
+    "keyword": "SSD",
+    "title": "This 400 gig model won't fit your 24 gig GPU. Still runs",
+    "hook": "This 400 gig model won't fit your 24 gig GPU. Still runs.",
+    "summary": "colibri setup in one step (Windows, macOS, Linux), the --list check that shows what fits before you download, Claude Code pointed at it fully local, a copy-paste agent setup prompt, and measured speeds for 16, 32 and 64 GB machines.",
+    "type": "Setup",
+    "tags": [
+      "local AI",
+      "colibri",
+      "mixture of experts",
+      "claude code",
+      "GPU",
+      "SSD"
+    ],
+    "file": "24-ssd.md"
+  },
+  {
     "id": "fit",
     "n": "24",
     "keyword": "FIT",
