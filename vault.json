@@ -346,5 +346,23 @@
       "workflow"
     ],
     "file": "23-handoff.md"
+  },
+  {
+    "id": "fit",
+    "n": "24",
+    "keyword": "FIT",
+    "title": "Same 20 gig model, but your SSD runs it 100 times slower",
+    "hook": "Same 20 gig model, but your SSD runs it 100 times slower.",
+    "summary": "The two-number cheat sheet: model size (params × bits ÷ 8, plus overhead and context cache) and speed (memory bandwidth ÷ GB read per token), with tables for quant sizes, VRAM/RAM/SSD bandwidth, what runs on 8 to 64 GB, and why mixture-of-experts models break the rule.",
+    "type": "Cheat sheet",
+    "tags": [
+      "local ai",
+      "gpu",
+      "vram",
+      "quantization",
+      "llm",
+      "hardware"
+    ],
+    "file": "24-fit.md"
   }
 ]
