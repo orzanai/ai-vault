@@ -29,6 +29,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 21 | Don't sell your old Android, plug it in | [PANEL: turn it into a second screen (PhoneBox setup)](21-panel.md) |
 | 22 | I never download a local model without this | [LOCAL: llmfit setup + what fits on 16/32/64 GB](22-local.md) |
 | 23 | Stop paying your AI to make the same mistake twice | [HANDOFF: the handoff prompt + setup for Claude, ChatGPT, Codex](23-handoff.md) |
+| 24 | Same 20 gig model, but your SSD runs it 100 times slower | [FIT: will this model run on my machine? (size + speed cheat sheet)](24-fit.md) |
 
 ---
 
