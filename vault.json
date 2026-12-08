@@ -382,5 +382,23 @@
       "hardware"
     ],
     "file": "24-fit.md"
+  },
+  {
+    "id": "slop",
+    "n": "26",
+    "keyword": "SLOP",
+    "title": "Stop shipping AI slop UI",
+    "hook": "Stop shipping AI slop UI.",
+    "summary": "Why AI-built apps all look the same (purple gradients, glowing blobs, fake LIVE badges, cards inside cards, emoji headings), the 8 tells with what to do instead, a no-slop block to paste into CLAUDE.md, and a ship checklist. Based on birep's \"LLM UI Smells & How to Avoid Them\".",
+    "type": "Rules",
+    "tags": [
+      "claude code",
+      "ui design",
+      "ai slop",
+      "claude.md",
+      "frontend",
+      "design"
+    ],
+    "file": "26-slop.md"
   }
 ]
