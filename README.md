@@ -31,6 +31,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 23 | Stop paying your AI to make the same mistake twice | [HANDOFF: the handoff prompt + setup for Claude, ChatGPT, Codex](23-handoff.md) |
 | 24 | This 400 gig model won't fit your 24 gig GPU. Still runs | [SSD: colibri setup + what fits on 16/32/64 GB](24-ssd.md) |
 | 24 | Same 20 gig model, but your SSD runs it 100 times slower | [FIT: will this model run on my machine? (size + speed cheat sheet)](24-fit.md) |
+| 26 | Stop shipping AI slop UI | [SLOP: no-slop UI rules for your CLAUDE.md](26-slop.md) |
 
 ---
 
