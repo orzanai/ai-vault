@@ -418,5 +418,23 @@
       "anthropic"
     ],
     "file": "28-drafts.md"
+  },
+  {
+    "id": "mac",
+    "n": "30",
+    "keyword": "MAC",
+    "title": "Xcode and the iOS Simulator on your Windows PC, free",
+    "hook": "Before you buy a Mac for iOS, try this free tool.",
+    "summary": "WSM (Windows Subsystem for macOS): the 2-minute PC check (Windows version, virtualization, Hypervisor Platform), what to run on 8, 8-12 and 16+ GB of RAM, the install steps, getting Xcode and the iOS Simulator running, the developer's speed numbers, and what to know before relying on it.",
+    "type": "Setup",
+    "tags": [
+      "xcode",
+      "ios",
+      "windows",
+      "macos",
+      "simulator",
+      "free tools"
+    ],
+    "file": "30-mac.md"
   }
 ]
