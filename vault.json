@@ -400,5 +400,23 @@
       "design"
     ],
     "file": "26-slop.md"
+  },
+  {
+    "id": "drafts",
+    "n": "28",
+    "keyword": "DRAFTS",
+    "title": "Claude Code writes bug reports for Anthropic. One setting turns it off",
+    "hook": "Before your next Claude Code session, flip this 1 setting.",
+    "summary": "What Claude-drafted feedback (the SendFeedback tool) does, the /config switch and feedbackDrafts values (off, quiet, notify), the one-session CLAUDE_CODE_SEND_FEEDBACK=0 option, the team-wide managed setting, and how to review or clear your draft queue with /feedback.",
+    "type": "Setting",
+    "tags": [
+      "claude code",
+      "privacy",
+      "settings",
+      "feedback",
+      "config",
+      "anthropic"
+    ],
+    "file": "28-drafts.md"
   }
 ]
