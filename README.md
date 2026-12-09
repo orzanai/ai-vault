@@ -33,6 +33,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 24 | Same 20 gig model, but your SSD runs it 100 times slower | [FIT: will this model run on my machine? (size + speed cheat sheet)](24-fit.md) |
 | 26 | Stop shipping AI slop UI | [SLOP: no-slop UI rules for your CLAUDE.md](26-slop.md) |
 | 28 | Claude Code writes bug reports for Anthropic. One setting turns it off | [DRAFTS: turn off Claude-drafted feedback (just you, one session, or your team)](28-drafts.md) |
+| 30 | Xcode and the iOS Simulator on your Windows PC, free | [MAC: WSM setup + what to run on 8, 16 GB and up](30-mac.md) |
 
 ---
 
