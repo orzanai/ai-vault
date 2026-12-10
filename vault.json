@@ -436,5 +436,23 @@
       "free tools"
     ],
     "file": "30-mac.md"
+  },
+  {
+    "id": "clean",
+    "n": "31",
+    "keyword": "CLEAN",
+    "title": "I let Claude clean my Mac. It found 191 GB.",
+    "hook": "I let Claude clean my Mac. It found 191 GB I didn't know I had.",
+    "summary": "The exact prompt (Mac and Windows) that makes Claude Code find what your AI and coding tools left on your disk, the folders where it hides (Hugging Face, LM Studio, Ollama, simulators, node_modules, caches), what you lose by deleting each pile, and the safer removal commands.",
+    "type": "Prompt",
+    "tags": [
+      "claude code",
+      "mac storage",
+      "disk space",
+      "local ai",
+      "ollama",
+      "hugging face"
+    ],
+    "file": "31-clean.md"
   }
 ]
