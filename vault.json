@@ -454,5 +454,22 @@
       "hugging face"
     ],
     "file": "31-clean.md"
+  },
+  {
+    "id": "gpu",
+    "n": "37",
+    "keyword": "GPU",
+    "title": "The 24 GB NVIDIA GPU in your Google AI Pro plan",
+    "hook": "Your $20 Gemini plan is hiding a 24-gig NVIDIA GPU.",
+    "summary": "How to use an L4 GPU in Google Colab with the 200 compute units in Google AI Pro: which GPU to pick, the browser steps, the Colab CLI commands, the prompt that gives your coding agent the GPU, and how to stop it burning units.",
+    "type": "Setup",
+    "tags": [
+      "google colab",
+      "gemini",
+      "gpu",
+      "local ai",
+      "coding agents"
+    ],
+    "file": "37-gpu.md"
   }
 ]
