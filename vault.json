@@ -488,5 +488,22 @@
       "skilloverrides"
     ],
     "file": "39-skills.md"
+  },
+  {
+    "id": "deepseek",
+    "n": "40",
+    "keyword": "DEEPSEEK",
+    "title": "Run Claude Code on DeepSeek V4.1 Flash for 26x less",
+    "hook": "DeepSeek just made your Claude Code 26x cheaper, but only if you change three lines.",
+    "summary": "DeepSeek's own lines to run Claude Code on V4.1 Flash for macOS, Linux and Windows, why every model line matters, the max-effort setting, and what to run on Flash versus Opus.",
+    "type": "Setup",
+    "tags": [
+      "claude-code",
+      "deepseek",
+      "llm",
+      "cost",
+      "setup"
+    ],
+    "file": "40-deepseek.md"
   }
 ]
