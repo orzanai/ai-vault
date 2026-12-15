@@ -471,5 +471,22 @@
       "coding agents"
     ],
     "file": "37-gpu.md"
+  },
+  {
+    "id": "skillbudget",
+    "n": "39",
+    "keyword": "SKILLS",
+    "title": "Claude reads only 64 of my 244 skills. Fix yours.",
+    "hook": "Everyone's installing hundreds of Claude skills. Nobody checks how many Claude actually reads.",
+    "summary": "How to see which skill descriptions Claude Code drops with /context, /doctor and /skill-doctor, the skillOverrides block to set rarely used skills to name-only, and what to keep on for a 200K or 1M context.",
+    "type": "Setup",
+    "tags": [
+      "claude-code",
+      "skills",
+      "context",
+      "settings",
+      "skilloverrides"
+    ],
+    "file": "39-skills.md"
   }
 ]
