@@ -37,6 +37,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 31 | I let Claude clean my Mac. It found 191 GB | [CLEAN: the disk-scan prompt + where the space hides](31-clean.md) |
 | 37 | Your $20 Gemini plan is hiding a 24 GB NVIDIA GPU | [GPU: Colab L4 setup + the prompt for your coding agent](37-gpu.md) |
 | 39 | Claude reads only 64 of my 244 skills. Fix yours. | [SKILLS: check your skill budget and set skillOverrides](39-skills.md) |
+| 40 | Run Claude Code on DeepSeek V4.1 Flash for 26x less | [DEEPSEEK: the env lines for macOS, Linux and Windows](40-deepseek.md) |
 
 ---
 
