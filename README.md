@@ -38,6 +38,7 @@ New reels add new entries. ⭐ Star the repo to get them.
 | 37 | Your $20 Gemini plan is hiding a 24 GB NVIDIA GPU | [GPU: Colab L4 setup + the prompt for your coding agent](37-gpu.md) |
 | 39 | Claude reads only 64 of my 244 skills. Fix yours. | [SKILLS: check your skill budget and set skillOverrides](39-skills.md) |
 | 40 | Run Claude Code on DeepSeek V4.1 Flash for 26x less | [DEEPSEEK: the env lines for macOS, Linux and Windows](40-deepseek.md) |
+| 44 | Let Claude's Gmail connector clear your 15 GB quota, safely | [INBOX: The cleanup prompt, size and age operators, and the Manual setting](44-inbox.md) |
 
 ---
 
