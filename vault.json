@@ -505,5 +505,23 @@
       "setup"
     ],
     "file": "40-deepseek.md"
+  },
+  {
+    "id": "inbox",
+    "n": "44",
+    "keyword": "INBOX",
+    "title": "Let Claude's Gmail connector clear your 15 GB quota, safely",
+    "hook": "Every Claude plan, even Free, can now trash your Gmail.",
+    "summary": "The prompt I'd give Claude's Gmail connector to find big and old mail, the Gmail search operators to feed it, how to keep Trash on Manual approval, and why trashed mail keeps counting against your 15 GB until you clear it.",
+    "type": "Prompt",
+    "tags": [
+      "claude",
+      "gmail",
+      "connectors",
+      "mcp",
+      "storage",
+      "prompts"
+    ],
+    "file": "44-inbox.md"
   }
 ]
